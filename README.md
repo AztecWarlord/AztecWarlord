@@ -13,7 +13,7 @@ I'm a Solidity developer focused on building secure, decentralized financial sys
 | [🪙 DeFi Stablecoin](https://github.com/AztecWarlord/foundry-defi-stablecoin-f23) | Exogenous, algorithmic, crypto-collateralized stablecoin pegged to $1. Uses Chainlink price feeds with wETH & wBTC collateral and health factor liquidation logic. | Solidity · Foundry · Chainlink |
 | [🎲 Smart Contract Lottery](https://github.com/AztecWarlord/foundry-smart-contract-lottery-f23) | Provably fair on-chain lottery using Chainlink VRF for verifiable randomness and Chainlink Automation for trustless execution. | Solidity · Foundry · Chainlink VRF |
 | [👑 DevKingz NFT](https://github.com/AztecWarlord/DevKingz) | NFT collection using Chainlink VRF to assign randomized traits at mint time. | Solidity · Chainlink VRF |
-| [💱 Aztec Token Exchange](https://github.com/AztecWarlord/aztec-token-exchange) | Full-stack decentralized token exchange with a React frontend and Truffle-based smart contract backend. | Solidity · JavaScript · React · Truffle |
+| [HomeLab](https://github.com/AztecWarlord/HomeLab) | Home lab built using proxmox, Ubuntu, Zabbix, TailScale, and PiHole  |
 | [💰 Fund Me](https://github.com/AztecWarlord/foundry-fund-me-f23) | Crowdfunding contract with Chainlink price feed integration and gas-optimized withdrawal patterns. | Solidity · Foundry · Chainlink |
 | [🖼️ DevKingzDeFi](https://github.com/AztecWarlord/DevKingz_DeFi_Project) | NFT collection ecosystem with a staking contract and a NFT rewards token. | Solidity · Foundry |
 
