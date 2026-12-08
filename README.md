@@ -10,7 +10,7 @@ I build infrastructure in my Proxmox homelab and run applications on a k3s clust
 |---|---|---|---|
 | Proxmox homelab | Virtualization, monitoring, and networking | Proxmox, Ubuntu, Zabbix, Tailscale, Pi-hole | [Kubernetes homelab](https://github.com/AztecWarlord/K8s_HomeLab) |
 | k3s cluster | Running Mealie on Kubernetes | k3s, Mealie | [Kubernetes homelab](https://github.com/AztecWarlord/K8s_HomeLab) |
-| Homarr deployment | Deploying an application with Helm | Homarr, Helm | [PLACEHOLDER: project URL] |
+| Homarr dashboard | Deploying a dashboard with Helm that includes Mealie | Homarr, Mealie, Helm | [PLACEHOLDER: project URL] |
 | Prometheus monitoring | Monitoring with Helm | Prometheus, Helm | [PLACEHOLDER: project URL] |
 | Python mini blockchain — in progress | Containerizing an application for Kubernetes | Python, Kubernetes | [Mini Blockchain](https://github.com/AztecWarlord/Mini_Blockchain) |
 
