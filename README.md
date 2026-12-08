@@ -8,10 +8,10 @@ I build infrastructure in my Proxmox homelab and run applications on a k3s clust
 
 | Project | What it demonstrates | Stack | Link |
 |---|---|---|---|
-| Proxmox homelab | Virtualization, monitoring, and networking | Proxmox, Ubuntu, Zabbix, Tailscale, Pi-hole | [Kubernetes homelab](https://github.com/AztecWarlord/K8s_HomeLab) |
-| k3s cluster | Running Mealie on Kubernetes | k3s, Mealie | [Kubernetes homelab](https://github.com/AztecWarlord/K8s_HomeLab) |
-| Homarr dashboard | Deploying a dashboard with Helm that includes Mealie | Homarr, Mealie, Helm | [PLACEHOLDER: project URL] |
-| Prometheus monitoring | Monitoring with Helm | Prometheus, Helm | [PLACEHOLDER: project URL] |
+| Proxmox homelab | Virtualization, monitoring, and networking | Proxmox, Ubuntu, Zabbix, Tailscale, Pi-hole | [k8s_pro](https://github.com/AztecWarlord/k8s_pro) |
+| k3s cluster | Running Mealie on Kubernetes | k3s, Mealie | [k8s_pro](https://github.com/AztecWarlord/k8s_pro) |
+| Homarr dashboard | Deploying a dashboard with Helm that includes Mealie | k3s, Homarr, Mealie, Helm | [k8s_pro](https://github.com/AztecWarlord/k8s_pro) |
+| Prometheus monitoring | Monitoring the k3s cluster with Helm | k3s, Prometheus, Helm | [k8s_pro](https://github.com/AztecWarlord/k8s_pro) |
 | Python mini blockchain — in progress | Containerizing an application for Kubernetes | Python, Kubernetes | [Mini Blockchain](https://github.com/AztecWarlord/Mini_Blockchain) |
 
 ## Tech Stack
